@@ -1,0 +1,10 @@
+fal-client
+gradio
+Pillow
+python-dotenv
+aiohttp
+requests
+
+pydantic
+typing-extensions
+python-json-logger
